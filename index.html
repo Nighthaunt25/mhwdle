@@ -1,79 +1,93 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MHW-dle — Devine le Monstre</title>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets\css\style.css">
-</head>
-<body>
-
-<header>
-  <div class="header-ornament">Monster Hunter World: Iceborne</div>
-  <h1>MHW-DLE</h1>
-  <div class="subtitle">Devine le monstre du jour grâce aux indices</div>
-  <div class="streak-badge">
-    <span>&#9670;</span>
-    <span id="streak-display">Série : 0</span>
-  </div>
-</header>
-
-<main>
-
-  <!-- LEGEND -->
-  <div class="legend">
-    <div class="legend-item">
-      <div class="legend-dot" style="background:#2d6a2d;border:1px solid #6fcf6f"></div>
-      Correct
-    </div>
-    <div class="legend-item">
-      <div class="legend-dot" style="background:#6a5a10;border:1px solid #f0c030"></div>
-      Partiel / Proche
-    </div>
-    <div class="legend-item">
-      <div class="legend-dot" style="background:#5a1a1a;border:1px solid #e05050"></div>
-      Incorrect
-    </div>
-  </div>
-
-  <!-- SEARCH -->
-  <div class="search-section">
-    <div class="search-wrapper">
-      <div class="search-input-wrap">
-        <input type="text" id="search-input" placeholder="Entrez un nom de monstre..." autocomplete="off" />
-        <div id="autocomplete"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MHW-dle — Devine le Monstre</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Barlow:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets\css\style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-ornament">Monster Hunter World: Iceborne</div>
+      <h1>MHW-DLE</h1>
+      <div class="subtitle">Devine le monstre du jour grâce aux indices</div>
+      <div class="streak-badge">
+        <span>&#9670;</span>
+        <span id="streak-display">Série : 0</span>
       </div>
-      <button id="guess-btn">DEVINER</button>
-    </div>
-    <div id="error-msg"></div>
-  </div>
+    </header>
 
-  <!-- COUNTER -->
-  <div class="guess-counter" id="guess-counter">0 / ∞ tentatives</div>
+    <main>
+      <!-- LEGEND -->
+      <div class="legend">
+        <div class="legend-item">
+          <div
+            class="legend-dot"
+            style="background: #2d6a2d; border: 1px solid #6fcf6f"
+          ></div>
+          Correct
+        </div>
+        <div class="legend-item">
+          <div
+            class="legend-dot"
+            style="background: #6a5a10; border: 1px solid #f0c030"
+          ></div>
+          Partiel / Proche
+        </div>
+        <div class="legend-item">
+          <div
+            class="legend-dot"
+            style="background: #5a1a1a; border: 1px solid #e05050"
+          ></div>
+          Incorrect
+        </div>
+      </div>
 
-  <!-- COLUMN HEADERS -->
-  <div class="grid-header" id="grid-header" style="display:none">
-    <div class="col-header">Monstre</div>
-    <div class="col-header">Espèce</div>
-    <div class="col-header">Éléments</div>
-    <div class="col-header">Lieu</div>
-    <div class="col-header">Taille</div>
-    <div class="col-header">Difficulté</div>
-  </div>
+      <!-- SEARCH -->
+      <div class="search-section">
+        <div class="search-wrapper">
+          <div class="search-input-wrap">
+            <input
+              type="text"
+              id="search-input"
+              placeholder="Entrez un nom de monstre..."
+              autocomplete="off"
+            />
+            <div id="autocomplete"></div>
+          </div>
+          <button id="guess-btn">DEVINER</button>
+        </div>
+        <div id="error-msg"></div>
+      </div>
 
-  <!-- GUESSES -->
-  <div id="guesses-container"></div>
+      <!-- COUNTER -->
+      <div class="guess-counter" id="guess-counter">0 / ∞ tentatives</div>
 
-  <!-- RESULT -->
-  <div id="result-banner">
-    <div class="result-title" id="result-title">VICTOIRE !</div>
-    <div class="result-sub" id="result-sub"></div>
-    <div class="result-monster" id="result-monster"></div>
-    <button id="new-game-btn">&#9670; Nouvelle Partie</button>
-  </div>
+      <!-- COLUMN HEADERS -->
+      <div class="grid-header" id="grid-header" style="display: none">
+        <div class="col-header">Monstre</div>
+        <div class="col-header">Espèce</div>
+        <div class="col-header">Éléments</div>
+        <div class="col-header">Lieu</div>
+        <div class="col-header">Taille</div>
+        <div class="col-header">Difficulté</div>
+      </div>
 
-</main>
-<script src="assets/script/script.js"></script>
-</body>
+      <!-- GUESSES -->
+      <div id="guesses-container"></div>
+
+      <!-- RESULT -->
+      <div id="result-banner">
+        <div class="result-title" id="result-title">VICTOIRE !</div>
+        <div class="result-sub" id="result-sub"></div>
+        <div class="result-monster" id="result-monster"></div>
+        <button id="new-game-btn">&#9670; Nouvelle Partie</button>
+      </div>
+    </main>
+    <script src="assets/script/script.js"></script>
+  </body>
 </html>

@@ -245,7 +245,7 @@ const MONSTRES = [
     espece: "Wyverne rapace",
     element: [],
     lieuDeRencontre: "Forêt ancienne",
-    tailleMin: 802.10,
+    tailleMin: 802.1,
     tailleMax: 1126.55,
     difficulterDeRencontre: 2,
   },
@@ -626,9 +626,7 @@ function pickTarget() {
   // Monstre pseudo-aléatoire basé sur la date du jour
   const today = new Date();
   const seed =
-    today.getFullYear() * 20 +
-    (today.getMonth() + 1) * 100 +
-    today.getDate();
+    today.getFullYear() * 20 + (today.getMonth() + 1) * 100 + today.getDate();
   return MONSTRES[seed % MONSTRES.length];
   //   const seed = Math.random() * (62 - 1) + 1;
   //   return MONSTRES[seed % MONSTRES.length];
